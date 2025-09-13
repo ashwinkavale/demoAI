@@ -1,0 +1,16 @@
+{
+  "kite_connect": {
+    "api_key": "YOUR_PROD_API_KEY",
+    "api_secret": "YOUR_PROD_API_SECRET",
+    "access_token": "YOUR_PROD_ACCESS_TOKEN"
+  },
+  "strategy": {
+    "instrument": "NIFTY",
+    "lot_size": 50,
+    "entry_threshold_percent": 0.5,
+    "exit_threshold_percent": 0.25,
+    "strike_gap": 100,
+    "trade_limit_per_day": 10,
+    "mode": "live"
+  }
+}
